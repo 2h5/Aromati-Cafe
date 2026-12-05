@@ -99,3 +99,9 @@ URLs. Update it and run `npm run seo:url` if the production domain changes.
 For detailed architecture and decisions, see `architecture.md` and `memory.md`.
 Read `PHOTOGRAPHS.md` before changing the photo pipeline and
 `supabase/POLICIES.md` before changing database behavior.
+
+## License
+
+© 2026 2h5. All rights reserved. This is not open-source software: no part of
+this repository may be copied, modified, distributed, or used without prior
+written permission. See [LICENSE](LICENSE).
